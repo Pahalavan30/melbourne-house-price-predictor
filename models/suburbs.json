@@ -1,0 +1,1572 @@
+{
+ "'Airport West'": {
+  "region": "'Western Metropolitan'",
+  "distance": 13.5,
+  "sales": 67
+ },
+ "'Albert Park'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 3.3,
+  "sales": 69
+ },
+ "'Altona Meadows'": {
+  "region": "'Western Metropolitan'",
+  "distance": 15.5,
+  "sales": 6
+ },
+ "'Altona North'": {
+  "region": "'Western Metropolitan'",
+  "distance": 11.1,
+  "sales": 56
+ },
+ "'Ascot Vale'": {
+  "region": "'Western Metropolitan'",
+  "distance": 5.9,
+  "sales": 130
+ },
+ "'Aspendale Gardens'": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 21.5,
+  "sales": 4
+ },
+ "'Avondale Heights'": {
+  "region": "'Western Metropolitan'",
+  "distance": 10.5,
+  "sales": 74
+ },
+ "'Bacchus Marsh'": {
+  "region": "'Western Victoria'",
+  "distance": 37.5,
+  "sales": 1
+ },
+ "'Balwyn North'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 9.2,
+  "sales": 171
+ },
+ "'Bayswater North'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 23.2,
+  "sales": 8
+ },
+ "'Beaconsfield Upper'": {
+  "region": "'Eastern Victoria'",
+  "distance": 39.8,
+  "sales": 1
+ },
+ "'Bentleigh East'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 13.9,
+  "sales": 249
+ },
+ "'Black Rock'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 17.3,
+  "sales": 12
+ },
+ "'Blackburn North'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 13.4,
+  "sales": 14
+ },
+ "'Blackburn South'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 13.4,
+  "sales": 12
+ },
+ "'Box Hill'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 13.1,
+  "sales": 59
+ },
+ "'Briar Hill'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 16.1,
+  "sales": 8
+ },
+ "'Brighton East'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 10.7,
+  "sales": 138
+ },
+ "'Brunswick East'": {
+  "region": "'Northern Metropolitan'",
+  "distance": 4.5,
+  "sales": 88
+ },
+ "'Brunswick West'": {
+  "region": "'Northern Metropolitan'",
+  "distance": 5.9,
+  "sales": 110
+ },
+ "'Burnside Heights'": {
+  "region": "'Western Metropolitan'",
+  "distance": 14.8,
+  "sales": 3
+ },
+ "'Burwood East'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 14.7,
+  "sales": 16
+ },
+ "'Carlton North'": {
+  "region": "'Northern Metropolitan'",
+  "distance": 3.2,
+  "sales": 48
+ },
+ "'Caroline Springs'": {
+  "region": "'Western Metropolitan'",
+  "distance": 14.8,
+  "sales": 11
+ },
+ "'Carrum Downs'": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 34.9,
+  "sales": 12
+ },
+ "'Caulfield East'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 9.3,
+  "sales": 9
+ },
+ "'Caulfield North'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 8.1,
+  "sales": 35
+ },
+ "'Caulfield South'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 9.3,
+  "sales": 47
+ },
+ "'Chelsea Heights'": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 27.0,
+  "sales": 4
+ },
+ "'Chirnside Park'": {
+  "region": "'Eastern Victoria'",
+  "distance": 27.1,
+  "sales": 2
+ },
+ "'Clayton South'": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 17.5,
+  "sales": 11
+ },
+ "'Clifton Hill'": {
+  "region": "'Northern Metropolitan'",
+  "distance": 3.4,
+  "sales": 57
+ },
+ "'Coburg North'": {
+  "region": "'Northern Metropolitan'",
+  "distance": 9.2,
+  "sales": 56
+ },
+ "'Cranbourne North'": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 34.7,
+  "sales": 2
+ },
+ "'Croydon Hills'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 23.0,
+  "sales": 4
+ },
+ "'Croydon North'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 23.0,
+  "sales": 7
+ },
+ "'Croydon South'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 23.0,
+  "sales": 1
+ },
+ "'Dandenong North'": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 24.7,
+  "sales": 16
+ },
+ "'Deer Park'": {
+  "region": "'Western Metropolitan'",
+  "distance": 14.8,
+  "sales": 14
+ },
+ "'Diamond Creek'": {
+  "region": "'Northern Victoria'",
+  "distance": 21.8,
+  "sales": 6
+ },
+ "'Diggers Rest'": {
+  "region": "'Western Metropolitan'",
+  "distance": 27.7,
+  "sales": 2
+ },
+ "'Dingley Village'": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 22.2,
+  "sales": 21
+ },
+ "'Doncaster East'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 14.3,
+  "sales": 41
+ },
+ "'East Melbourne'": {
+  "region": "'Northern Metropolitan'",
+  "distance": 1.5,
+  "sales": 22
+ },
+ "'Eltham North'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 18.0,
+  "sales": 13
+ },
+ "'Endeavour Hills'": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 28.5,
+  "sales": 5
+ },
+ "'Essendon North'": {
+  "region": "'Western Metropolitan'",
+  "distance": 9.4,
+  "sales": 22
+ },
+ "'Essendon West'": {
+  "region": "'Western Metropolitan'",
+  "distance": 9.8,
+  "sales": 26
+ },
+ "'Ferntree Gully'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 24.8,
+  "sales": 22
+ },
+ "'Fitzroy North'": {
+  "region": "'Northern Metropolitan'",
+  "distance": 3.5,
+  "sales": 93
+ },
+ "'Forest Hill'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 15.4,
+  "sales": 22
+ },
+ "'Frankston North'": {
+  "region": "'Eastern Victoria'",
+  "distance": 36.9,
+  "sales": 4
+ },
+ "'Frankston South'": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 38.0,
+  "sales": 16
+ },
+ "'Gladstone Park'": {
+  "region": "'Western Metropolitan'",
+  "distance": 12.9,
+  "sales": 20
+ },
+ "'Glen Huntly'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 10.4,
+  "sales": 17
+ },
+ "'Glen Iris'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 9.2,
+  "sales": 195
+ },
+ "'Glen Waverley'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 16.7,
+  "sales": 45
+ },
+ "'Hampton East'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 14.5,
+  "sales": 25
+ },
+ "'Hampton Park'": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 33.3,
+  "sales": 4
+ },
+ "'Hawthorn East'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 7.5,
+  "sales": 119
+ },
+ "'Heidelberg Heights'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 10.5,
+  "sales": 78
+ },
+ "'Heidelberg West'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 9.4,
+  "sales": 76
+ },
+ "'Hoppers Crossing'": {
+  "region": "'Western Metropolitan'",
+  "distance": 18.4,
+  "sales": 38
+ },
+ "'Ivanhoe East'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 9.0,
+  "sales": 25
+ },
+ "'Keilor Downs'": {
+  "region": "'Western Metropolitan'",
+  "distance": 15.5,
+  "sales": 15
+ },
+ "'Keilor East'": {
+  "region": "'Western Metropolitan'",
+  "distance": 12.8,
+  "sales": 121
+ },
+ "'Keilor Lodge'": {
+  "region": "'Western Metropolitan'",
+  "distance": 15.5,
+  "sales": 2
+ },
+ "'Keilor Park'": {
+  "region": "'Western Metropolitan'",
+  "distance": 14.5,
+  "sales": 22
+ },
+ "'Kew East'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 7.5,
+  "sales": 49
+ },
+ "'Kings Park'": {
+  "region": "'Western Metropolitan'",
+  "distance": 14.0,
+  "sales": 5
+ },
+ "'Lower Plenty'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 14.6,
+  "sales": 5
+ },
+ "'Malvern East'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 11.2,
+  "sales": 117
+ },
+ "'Meadow Heights'": {
+  "region": "'Northern Metropolitan'",
+  "distance": 17.4,
+  "sales": 17
+ },
+ "'Melton South'": {
+  "region": "'Western Victoria'",
+  "distance": 29.8,
+  "sales": 18
+ },
+ "'Melton West'": {
+  "region": "'Northern Victoria'",
+  "distance": 31.7,
+  "sales": 8
+ },
+ "'Middle Park'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 4.1,
+  "sales": 34
+ },
+ "'Mill Park'": {
+  "region": "'Northern Metropolitan'",
+  "distance": 17.9,
+  "sales": 43
+ },
+ "'Mont Albert'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 11.8,
+  "sales": 34
+ },
+ "'Moonee Ponds'": {
+  "region": "'Western Metropolitan'",
+  "distance": 6.9,
+  "sales": 149
+ },
+ "'Mount Evelyn'": {
+  "region": "'Eastern Victoria'",
+  "distance": 31.6,
+  "sales": 2
+ },
+ "'Mount Waverley'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 14.2,
+  "sales": 57
+ },
+ "'Narre Warren'": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 34.1,
+  "sales": 7
+ },
+ "'New Gisborne'": {
+  "region": "'Northern Victoria'",
+  "distance": 48.1,
+  "sales": 1
+ },
+ "'Noble Park'": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 22.7,
+  "sales": 12
+ },
+ "'North Melbourne'": {
+  "region": "'Northern Metropolitan'",
+  "distance": 2.3,
+  "sales": 81
+ },
+ "'North Warrandyte'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 21.1,
+  "sales": 2
+ },
+ "'Notting Hill'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 16.7,
+  "sales": 3
+ },
+ "'Oak Park'": {
+  "region": "'Northern Metropolitan'",
+  "distance": 11.5,
+  "sales": 63
+ },
+ "'Oakleigh East'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 12.3,
+  "sales": 11
+ },
+ "'Oakleigh South'": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 14.7,
+  "sales": 58
+ },
+ "'Pascoe Vale'": {
+  "region": "'Northern Metropolitan'",
+  "distance": 9.9,
+  "sales": 171
+ },
+ "'Point Cook'": {
+  "region": "'Western Metropolitan'",
+  "distance": 14.7,
+  "sales": 13
+ },
+ "'Port Melbourne'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 3.8,
+  "sales": 153
+ },
+ "'Princes Hill'": {
+  "region": "'Northern Metropolitan'",
+  "distance": 3.5,
+  "sales": 5
+ },
+ "'Riddells Creek'": {
+  "region": "'Northern Victoria'",
+  "distance": 47.4,
+  "sales": 1
+ },
+ "'Ringwood East'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 21.3,
+  "sales": 12
+ },
+ "'Ringwood North'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 19.9,
+  "sales": 10
+ },
+ "'Roxburgh Park'": {
+  "region": "'Northern Metropolitan'",
+  "distance": 20.6,
+  "sales": 15
+ },
+ "'South Kingsville'": {
+  "region": "'Western Metropolitan'",
+  "distance": 9.1,
+  "sales": 22
+ },
+ "'South Melbourne'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 2.1,
+  "sales": 85
+ },
+ "'South Morang'": {
+  "region": "'Northern Metropolitan'",
+  "distance": 20.5,
+  "sales": 21
+ },
+ "'South Yarra'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 3.3,
+  "sales": 202
+ },
+ "'Springvale South'": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 22.2,
+  "sales": 3
+ },
+ "'St Albans'": {
+  "region": "'Western Metropolitan'",
+  "distance": 14.0,
+  "sales": 25
+ },
+ "'St Helena'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 16.1,
+  "sales": 3
+ },
+ "'St Kilda'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 6.1,
+  "sales": 162
+ },
+ "'Strathmore Heights'": {
+  "region": "'Western Metropolitan'",
+  "distance": 12.5,
+  "sales": 6
+ },
+ "'Sunshine North'": {
+  "region": "'Western Metropolitan'",
+  "distance": 13.3,
+  "sales": 68
+ },
+ "'Sunshine West'": {
+  "region": "'Western Metropolitan'",
+  "distance": 13.5,
+  "sales": 86
+ },
+ "'Surrey Hills'": {
+  "region": "'Southern Metropolitan'",
+  "distance": 11.2,
+  "sales": 125
+ },
+ "'Taylors Hill'": {
+  "region": "'Western Metropolitan'",
+  "distance": 18.0,
+  "sales": 7
+ },
+ "'Taylors Lakes'": {
+  "region": "'Western Metropolitan'",
+  "distance": 15.5,
+  "sales": 22
+ },
+ "'Templestowe Lower'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 13.8,
+  "sales": 92
+ },
+ "'The Basin'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 27.0,
+  "sales": 4
+ },
+ "'Vermont South'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 17.2,
+  "sales": 13
+ },
+ "'Wantirna South'": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 14.7,
+  "sales": 22
+ },
+ "'Watsonia North'": {
+  "region": "'Northern Metropolitan'",
+  "distance": 14.5,
+  "sales": 10
+ },
+ "'West Footscray'": {
+  "region": "'Western Metropolitan'",
+  "distance": 8.2,
+  "sales": 105
+ },
+ "'West Melbourne'": {
+  "region": "'Northern Metropolitan'",
+  "distance": 1.9,
+  "sales": 31
+ },
+ "'Wheelers Hill'": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 16.7,
+  "sales": 26
+ },
+ "'Williams Landing'": {
+  "region": "'Western Metropolitan'",
+  "distance": 17.6,
+  "sales": 2
+ },
+ "'Williamstown North'": {
+  "region": "'Western Metropolitan'",
+  "distance": 8.9,
+  "sales": 19
+ },
+ "'Wonga Park'": {
+  "region": "'Eastern Victoria'",
+  "distance": 25.2,
+  "sales": 1
+ },
+ "'Wyndham Vale'": {
+  "region": "'Western Metropolitan'",
+  "distance": 27.2,
+  "sales": 4
+ },
+ "'Yarra Glen'": {
+  "region": "'Northern Victoria'",
+  "distance": 31.4,
+  "sales": 1
+ },
+ "Abbotsford": {
+  "region": "'Northern Metropolitan'",
+  "distance": 2.5,
+  "sales": 56
+ },
+ "Aberfeldie": {
+  "region": "'Western Metropolitan'",
+  "distance": 9.1,
+  "sales": 44
+ },
+ "Albanvale": {
+  "region": "'Western Metropolitan'",
+  "distance": 14.0,
+  "sales": 6
+ },
+ "Albion": {
+  "region": "'Western Metropolitan'",
+  "distance": 13.9,
+  "sales": 41
+ },
+ "Alphington": {
+  "region": "'Northern Metropolitan'",
+  "distance": 6.4,
+  "sales": 34
+ },
+ "Altona": {
+  "region": "'Western Metropolitan'",
+  "distance": 13.8,
+  "sales": 74
+ },
+ "Ardeer": {
+  "region": "'Western Metropolitan'",
+  "distance": 12.8,
+  "sales": 3
+ },
+ "Armadale": {
+  "region": "'Southern Metropolitan'",
+  "distance": 6.3,
+  "sales": 95
+ },
+ "Ashburton": {
+  "region": "'Southern Metropolitan'",
+  "distance": 11.0,
+  "sales": 60
+ },
+ "Ashwood": {
+  "region": "'Southern Metropolitan'",
+  "distance": 12.2,
+  "sales": 46
+ },
+ "Aspendale": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 21.5,
+  "sales": 7
+ },
+ "Attwood": {
+  "region": "'Northern Metropolitan'",
+  "distance": 16.5,
+  "sales": 1
+ },
+ "Balaclava": {
+  "region": "'Southern Metropolitan'",
+  "distance": 6.6,
+  "sales": 27
+ },
+ "Balwyn": {
+  "region": "'Southern Metropolitan'",
+  "distance": 9.7,
+  "sales": 107
+ },
+ "Bayswater": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 23.2,
+  "sales": 14
+ },
+ "Beaconsfield": {
+  "region": "'Eastern Victoria'",
+  "distance": 39.0,
+  "sales": 2
+ },
+ "Beaumaris": {
+  "region": "'Southern Metropolitan'",
+  "distance": 17.3,
+  "sales": 18
+ },
+ "Bellfield": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 9.5,
+  "sales": 16
+ },
+ "Bentleigh": {
+  "region": "'Southern Metropolitan'",
+  "distance": 13.0,
+  "sales": 139
+ },
+ "Berwick": {
+  "region": "'Eastern Victoria'",
+  "distance": 35.2,
+  "sales": 13
+ },
+ "Blackburn": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 13.4,
+  "sales": 21
+ },
+ "Bonbeach": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 27.0,
+  "sales": 4
+ },
+ "Boronia": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 25.0,
+  "sales": 14
+ },
+ "Braybrook": {
+  "region": "'Western Metropolitan'",
+  "distance": 10.8,
+  "sales": 46
+ },
+ "Brighton": {
+  "region": "'Southern Metropolitan'",
+  "distance": 11.2,
+  "sales": 186
+ },
+ "Broadmeadows": {
+  "region": "'Northern Metropolitan'",
+  "distance": 14.0,
+  "sales": 23
+ },
+ "Brookfield": {
+  "region": "'Western Victoria'",
+  "distance": 29.8,
+  "sales": 1
+ },
+ "Brooklyn": {
+  "region": "'Western Metropolitan'",
+  "distance": 6.4,
+  "sales": 9
+ },
+ "Brunswick": {
+  "region": "'Northern Metropolitan'",
+  "distance": 5.2,
+  "sales": 222
+ },
+ "Bulleen": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 11.8,
+  "sales": 71
+ },
+ "Bullengarook": {
+  "region": "'Northern Victoria'",
+  "distance": 45.9,
+  "sales": 1
+ },
+ "Bundoora": {
+  "region": "'Northern Metropolitan'",
+  "distance": 12.1,
+  "sales": 36
+ },
+ "Burnley": {
+  "region": "'Northern Metropolitan'",
+  "distance": 3.5,
+  "sales": 7
+ },
+ "Burnside": {
+  "region": "'Western Metropolitan'",
+  "distance": 14.8,
+  "sales": 2
+ },
+ "Burwood": {
+  "region": "'Southern Metropolitan'",
+  "distance": 11.7,
+  "sales": 84
+ },
+ "Cairnlea": {
+  "region": "'Western Metropolitan'",
+  "distance": 14.8,
+  "sales": 7
+ },
+ "Camberwell": {
+  "region": "'Southern Metropolitan'",
+  "distance": 7.8,
+  "sales": 132
+ },
+ "Campbellfield": {
+  "region": "'Northern Metropolitan'",
+  "distance": 14.5,
+  "sales": 4
+ },
+ "Canterbury": {
+  "region": "'Southern Metropolitan'",
+  "distance": 9.0,
+  "sales": 54
+ },
+ "Carlton": {
+  "region": "'Northern Metropolitan'",
+  "distance": 1.8,
+  "sales": 51
+ },
+ "Carnegie": {
+  "region": "'Southern Metropolitan'",
+  "distance": 11.4,
+  "sales": 146
+ },
+ "Carrum": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 31.2,
+  "sales": 9
+ },
+ "Caulfield": {
+  "region": "'Southern Metropolitan'",
+  "distance": 8.9,
+  "sales": 12
+ },
+ "Chadstone": {
+  "region": "'Southern Metropolitan'",
+  "distance": 13.6,
+  "sales": 35
+ },
+ "Chelsea": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 27.0,
+  "sales": 5
+ },
+ "Cheltenham": {
+  "region": "'Southern Metropolitan'",
+  "distance": 17.9,
+  "sales": 46
+ },
+ "Clarinda": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 17.5,
+  "sales": 4
+ },
+ "Clayton": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 16.7,
+  "sales": 13
+ },
+ "Coburg": {
+  "region": "'Northern Metropolitan'",
+  "distance": 7.8,
+  "sales": 190
+ },
+ "Collingwood": {
+  "region": "'Northern Metropolitan'",
+  "distance": 1.6,
+  "sales": 65
+ },
+ "Coolaroo": {
+  "region": "'Northern Metropolitan'",
+  "distance": 17.4,
+  "sales": 4
+ },
+ "Craigieburn": {
+  "region": "'Northern Metropolitan'",
+  "distance": 20.6,
+  "sales": 47
+ },
+ "Cranbourne": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 34.7,
+  "sales": 3
+ },
+ "Cremorne": {
+  "region": "'Northern Metropolitan'",
+  "distance": 2.5,
+  "sales": 25
+ },
+ "Croydon": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 23.0,
+  "sales": 33
+ },
+ "Dallas": {
+  "region": "'Northern Metropolitan'",
+  "distance": 14.0,
+  "sales": 6
+ },
+ "Dandenong": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 24.7,
+  "sales": 13
+ },
+ "Deepdene": {
+  "region": "'Southern Metropolitan'",
+  "distance": 7.9,
+  "sales": 2
+ },
+ "Delahey": {
+  "region": "'Western Metropolitan'",
+  "distance": 18.0,
+  "sales": 6
+ },
+ "Derrimut": {
+  "region": "'Western Metropolitan'",
+  "distance": 14.7,
+  "sales": 5
+ },
+ "Docklands": {
+  "region": "'Southern Metropolitan'",
+  "distance": 1.9,
+  "sales": 3
+ },
+ "Doncaster": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 13.9,
+  "sales": 116
+ },
+ "Donvale": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 16.1,
+  "sales": 13
+ },
+ "Doreen": {
+  "region": "'Northern Victoria'",
+  "distance": 25.9,
+  "sales": 6
+ },
+ "Doveton": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 28.8,
+  "sales": 7
+ },
+ "Eaglemont": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 10.3,
+  "sales": 23
+ },
+ "Edithvale": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 27.0,
+  "sales": 9
+ },
+ "Elsternwick": {
+  "region": "'Southern Metropolitan'",
+  "distance": 8.5,
+  "sales": 61
+ },
+ "Eltham": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 18.0,
+  "sales": 25
+ },
+ "Elwood": {
+  "region": "'Southern Metropolitan'",
+  "distance": 7.7,
+  "sales": 131
+ },
+ "Emerald": {
+  "region": "'Eastern Victoria'",
+  "distance": 36.9,
+  "sales": 1
+ },
+ "Epping": {
+  "region": "'Northern Metropolitan'",
+  "distance": 19.6,
+  "sales": 52
+ },
+ "Essendon": {
+  "region": "'Western Metropolitan'",
+  "distance": 8.0,
+  "sales": 220
+ },
+ "Fairfield": {
+  "region": "'Northern Metropolitan'",
+  "distance": 5.8,
+  "sales": 43
+ },
+ "Fawkner": {
+  "region": "'Northern Metropolitan'",
+  "distance": 12.4,
+  "sales": 102
+ },
+ "Fitzroy": {
+  "region": "'Northern Metropolitan'",
+  "distance": 1.6,
+  "sales": 59
+ },
+ "Flemington": {
+  "region": "'Northern Metropolitan'",
+  "distance": 4.4,
+  "sales": 62
+ },
+ "Footscray": {
+  "region": "'Western Metropolitan'",
+  "distance": 6.4,
+  "sales": 132
+ },
+ "Frankston": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 38.0,
+  "sales": 24
+ },
+ "Gardenvale": {
+  "region": "'Southern Metropolitan'",
+  "distance": 9.8,
+  "sales": 6
+ },
+ "Gisborne": {
+  "region": "'Northern Victoria'",
+  "distance": 45.9,
+  "sales": 8
+ },
+ "Glenroy": {
+  "region": "'Northern Metropolitan'",
+  "distance": 13.0,
+  "sales": 159
+ },
+ "Gowanbrae": {
+  "region": "'Western Metropolitan'",
+  "distance": 13.6,
+  "sales": 24
+ },
+ "Greensborough": {
+  "region": "'Northern Metropolitan'",
+  "distance": 16.1,
+  "sales": 36
+ },
+ "Greenvale": {
+  "region": "'Northern Metropolitan'",
+  "distance": 20.4,
+  "sales": 17
+ },
+ "Hadfield": {
+  "region": "'Northern Metropolitan'",
+  "distance": 12.1,
+  "sales": 62
+ },
+ "Hallam": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 32.3,
+  "sales": 5
+ },
+ "Hampton": {
+  "region": "'Southern Metropolitan'",
+  "distance": 13.7,
+  "sales": 130
+ },
+ "Hawthorn": {
+  "region": "'Southern Metropolitan'",
+  "distance": 4.6,
+  "sales": 191
+ },
+ "Healesville": {
+  "region": "'Northern Victoria'",
+  "distance": 45.2,
+  "sales": 1
+ },
+ "Heathmont": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 21.3,
+  "sales": 16
+ },
+ "Heidelberg": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 10.6,
+  "sales": 51
+ },
+ "Highett": {
+  "region": "'Southern Metropolitan'",
+  "distance": 16.0,
+  "sales": 27
+ },
+ "Hillside": {
+  "region": "'Western Metropolitan'",
+  "distance": 18.0,
+  "sales": 18
+ },
+ "Hughesdale": {
+  "region": "'Southern Metropolitan'",
+  "distance": 13.0,
+  "sales": 35
+ },
+ "Huntingdale": {
+  "region": "'Southern Metropolitan'",
+  "distance": 12.3,
+  "sales": 7
+ },
+ "Hurstbridge": {
+  "region": "'Northern Victoria'",
+  "distance": 26.1,
+  "sales": 2
+ },
+ "Ivanhoe": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 7.9,
+  "sales": 98
+ },
+ "Jacana": {
+  "region": "'Northern Metropolitan'",
+  "distance": 14.5,
+  "sales": 25
+ },
+ "Kealba": {
+  "region": "'Western Metropolitan'",
+  "distance": 15.0,
+  "sales": 19
+ },
+ "Keilor": {
+  "region": "'Western Metropolitan'",
+  "distance": 14.5,
+  "sales": 9
+ },
+ "Kensington": {
+  "region": "'Northern Metropolitan'",
+  "distance": 4.2,
+  "sales": 117
+ },
+ "Kew": {
+  "region": "'Southern Metropolitan'",
+  "distance": 5.6,
+  "sales": 177
+ },
+ "Keysborough": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 25.2,
+  "sales": 11
+ },
+ "Kilsyth": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 26.0,
+  "sales": 4
+ },
+ "Kingsbury": {
+  "region": "'Northern Metropolitan'",
+  "distance": 12.4,
+  "sales": 13
+ },
+ "Kingsville": {
+  "region": "'Western Metropolitan'",
+  "distance": 7.8,
+  "sales": 34
+ },
+ "Knoxfield": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 23.3,
+  "sales": 4
+ },
+ "Kooyong": {
+  "region": "'Southern Metropolitan'",
+  "distance": 6.1,
+  "sales": 2
+ },
+ "Kurunjang": {
+  "region": "'Northern Victoria'",
+  "distance": 31.7,
+  "sales": 4
+ },
+ "Lalor": {
+  "region": "'Northern Metropolitan'",
+  "distance": 16.3,
+  "sales": 42
+ },
+ "Langwarrin": {
+  "region": "'Eastern Victoria'",
+  "distance": 41.0,
+  "sales": 6
+ },
+ "Maidstone": {
+  "region": "'Western Metropolitan'",
+  "distance": 9.2,
+  "sales": 94
+ },
+ "Malvern": {
+  "region": "'Southern Metropolitan'",
+  "distance": 7.4,
+  "sales": 67
+ },
+ "Maribyrnong": {
+  "region": "'Western Metropolitan'",
+  "distance": 8.7,
+  "sales": 96
+ },
+ "McKinnon": {
+  "region": "'Southern Metropolitan'",
+  "distance": 11.4,
+  "sales": 8
+ },
+ "Melbourne": {
+  "region": "'Northern Metropolitan'",
+  "distance": 2.8,
+  "sales": 46
+ },
+ "Melton": {
+  "region": "'Western Victoria'",
+  "distance": 31.7,
+  "sales": 12
+ },
+ "Mentone": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 20.0,
+  "sales": 26
+ },
+ "Mernda": {
+  "region": "'Northern Metropolitan'",
+  "distance": 25.9,
+  "sales": 9
+ },
+ "Mitcham": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 17.2,
+  "sales": 30
+ },
+ "Monbulk": {
+  "region": "'Eastern Victoria'",
+  "distance": 34.1,
+  "sales": 1
+ },
+ "Montmorency": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 16.2,
+  "sales": 17
+ },
+ "Montrose": {
+  "region": "'Eastern Victoria'",
+  "distance": 28.8,
+  "sales": 1
+ },
+ "Moorabbin": {
+  "region": "'Southern Metropolitan'",
+  "distance": 14.6,
+  "sales": 64
+ },
+ "Mooroolbark": {
+  "region": "'Eastern Victoria'",
+  "distance": 26.5,
+  "sales": 12
+ },
+ "Mordialloc": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 21.5,
+  "sales": 18
+ },
+ "Mulgrave": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 18.8,
+  "sales": 29
+ },
+ "Murrumbeena": {
+  "region": "'Southern Metropolitan'",
+  "distance": 12.1,
+  "sales": 82
+ },
+ "Newport": {
+  "region": "'Western Metropolitan'",
+  "distance": 8.4,
+  "sales": 137
+ },
+ "Niddrie": {
+  "region": "'Western Metropolitan'",
+  "distance": 11.2,
+  "sales": 82
+ },
+ "Northcote": {
+  "region": "'Northern Metropolitan'",
+  "distance": 5.5,
+  "sales": 188
+ },
+ "Nunawading": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 15.4,
+  "sales": 20
+ },
+ "Oakleigh": {
+  "region": "'Southern Metropolitan'",
+  "distance": 14.0,
+  "sales": 47
+ },
+ "Officer": {
+  "region": "'Eastern Victoria'",
+  "distance": 43.3,
+  "sales": 1
+ },
+ "Ormond": {
+  "region": "'Southern Metropolitan'",
+  "distance": 11.8,
+  "sales": 83
+ },
+ "Pakenham": {
+  "region": "'Eastern Victoria'",
+  "distance": 47.3,
+  "sales": 3
+ },
+ "Parkdale": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 21.5,
+  "sales": 24
+ },
+ "Parkville": {
+  "region": "'Northern Metropolitan'",
+  "distance": 2.6,
+  "sales": 31
+ },
+ "Plumpton": {
+  "region": "'Western Metropolitan'",
+  "distance": 23.8,
+  "sales": 1
+ },
+ "Prahran": {
+  "region": "'Southern Metropolitan'",
+  "distance": 4.5,
+  "sales": 123
+ },
+ "Preston": {
+  "region": "'Northern Metropolitan'",
+  "distance": 8.8,
+  "sales": 239
+ },
+ "Reservoir": {
+  "region": "'Northern Metropolitan'",
+  "distance": 11.2,
+  "sales": 359
+ },
+ "Richmond": {
+  "region": "'Northern Metropolitan'",
+  "distance": 2.6,
+  "sales": 260
+ },
+ "Ringwood": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 19.9,
+  "sales": 20
+ },
+ "Ripponlea": {
+  "region": "'Southern Metropolitan'",
+  "distance": 7.4,
+  "sales": 9
+ },
+ "Rockbank": {
+  "region": "'Western Metropolitan'",
+  "distance": 23.8,
+  "sales": 1
+ },
+ "Rosanna": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 11.4,
+  "sales": 61
+ },
+ "Rowville": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 23.5,
+  "sales": 10
+ },
+ "Sandhurst": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 34.7,
+  "sales": 1
+ },
+ "Sandringham": {
+  "region": "'Southern Metropolitan'",
+  "distance": 15.2,
+  "sales": 25
+ },
+ "Scoresby": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 22.2,
+  "sales": 8
+ },
+ "Seabrook": {
+  "region": "'Western Metropolitan'",
+  "distance": 15.5,
+  "sales": 3
+ },
+ "Seaford": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 35.4,
+  "sales": 14
+ },
+ "Seaholme": {
+  "region": "'Western Metropolitan'",
+  "distance": 11.8,
+  "sales": 6
+ },
+ "Seddon": {
+  "region": "'Western Metropolitan'",
+  "distance": 6.6,
+  "sales": 62
+ },
+ "Silvan": {
+  "region": "'Eastern Victoria'",
+  "distance": 34.6,
+  "sales": 2
+ },
+ "Skye": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 34.7,
+  "sales": 2
+ },
+ "Southbank": {
+  "region": "'Southern Metropolitan'",
+  "distance": 1.2,
+  "sales": 41
+ },
+ "Spotswood": {
+  "region": "'Western Metropolitan'",
+  "distance": 7.7,
+  "sales": 29
+ },
+ "Springvale": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 20.8,
+  "sales": 9
+ },
+ "Strathmore": {
+  "region": "'Western Metropolitan'",
+  "distance": 9.7,
+  "sales": 63
+ },
+ "Sunbury": {
+  "region": "'Western Metropolitan'",
+  "distance": 31.7,
+  "sales": 38
+ },
+ "Sunshine": {
+  "region": "'Western Metropolitan'",
+  "distance": 12.6,
+  "sales": 111
+ },
+ "Sydenham": {
+  "region": "'Western Metropolitan'",
+  "distance": 18.0,
+  "sales": 5
+ },
+ "Tarneit": {
+  "region": "'Western Metropolitan'",
+  "distance": 18.4,
+  "sales": 10
+ },
+ "Templestowe": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 15.5,
+  "sales": 19
+ },
+ "Thomastown": {
+  "region": "'Northern Metropolitan'",
+  "distance": 15.3,
+  "sales": 29
+ },
+ "Thornbury": {
+  "region": "'Northern Metropolitan'",
+  "distance": 6.5,
+  "sales": 139
+ },
+ "Toorak": {
+  "region": "'Southern Metropolitan'",
+  "distance": 4.6,
+  "sales": 100
+ },
+ "Travancore": {
+  "region": "'Western Metropolitan'",
+  "distance": 5.3,
+  "sales": 10
+ },
+ "Truganina": {
+  "region": "'Western Metropolitan'",
+  "distance": 18.4,
+  "sales": 5
+ },
+ "Tullamarine": {
+  "region": "'Western Metropolitan'",
+  "distance": 12.9,
+  "sales": 13
+ },
+ "Upwey": {
+  "region": "'Eastern Victoria'",
+  "distance": 29.3,
+  "sales": 1
+ },
+ "Vermont": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 17.2,
+  "sales": 14
+ },
+ "Viewbank": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 13.8,
+  "sales": 41
+ },
+ "Wallan": {
+  "region": "'Northern Victoria'",
+  "distance": 44.2,
+  "sales": 1
+ },
+ "Wantirna": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 14.7,
+  "sales": 12
+ },
+ "Warrandyte": {
+  "region": "'Eastern Metropolitan'",
+  "distance": 21.1,
+  "sales": 5
+ },
+ "Waterways": {
+  "region": "'South-Eastern Metropolitan'",
+  "distance": 21.5,
+  "sales": 2
+ },
+ "Watsonia": {
+  "region": "'Northern Metropolitan'",
+  "distance": 14.9,
+  "sales": 52
+ },
+ "Werribee": {
+  "region": "'Western Metropolitan'",
+  "distance": 14.7,
+  "sales": 50
+ },
+ "Westmeadows": {
+  "region": "'Northern Metropolitan'",
+  "distance": 16.5,
+  "sales": 14
+ },
+ "Whittlesea": {
+  "region": "'Northern Victoria'",
+  "distance": 35.5,
+  "sales": 1
+ },
+ "Williamstown": {
+  "region": "'Western Metropolitan'",
+  "distance": 8.0,
+  "sales": 107
+ },
+ "Windsor": {
+  "region": "'Southern Metropolitan'",
+  "distance": 5.1,
+  "sales": 60
+ },
+ "Wollert": {
+  "region": "'Northern Metropolitan'",
+  "distance": 25.5,
+  "sales": 9
+ },
+ "Yallambie": {
+  "region": "'Northern Metropolitan'",
+  "distance": 15.0,
+  "sales": 24
+ },
+ "Yarraville": {
+  "region": "'Western Metropolitan'",
+  "distance": 7.0,
+  "sales": 164
+ }
+}

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melbourne House Price Predictor</title>
+<style>
+  :root { --bg:#f6f5f1; --card:#fff; --ink:#1d1d1b; --muted:#6b6a65; --line:#e3e1da; --accent:#1f4e79; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width:560px; margin:0 auto; padding:40px 16px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  .sub { color:var(--muted); margin:0 0 24px; }
+  form { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  label { font-size:.85rem; color:var(--muted); display:flex; flex-direction:column; gap:4px; }
+  .full { grid-column:1 / -1; }
+  input, select { font:inherit; padding:9px 10px; border:1px solid var(--line); border-radius:8px; background:#fff; color:var(--ink); }
+  button { grid-column:1 / -1; font:inherit; font-weight:600; padding:11px; border:0; border-radius:8px; background:var(--accent); color:#fff; cursor:pointer; }
+  button:disabled { opacity:.6; }
+  #result { margin-top:20px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; display:none; }
+  .price { font-size:2.2rem; font-weight:700; margin:4px 0; }
+  .range, .meta { color:var(--muted); font-size:.9rem; margin:4px 0; }
+  .error { color:#a3271f; }
+  footer { margin-top:24px; font-size:.8rem; color:var(--muted); }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Melbourne House Price Predictor</h1>
+  <p class="sub">XGBoost model trained on 13,580 Melbourne sales (2016–17).</p>
+
+  <form id="f">
+    <label class="full">Suburb
+      <input id="suburb" list="suburbs" required placeholder="Start typing, e.g. Brunswick">
+      <datalist id="suburbs"></datalist>
+    </label>
+    <label>Property type
+      <select id="type"><option value="h">House</option><option value="t">Townhouse</option><option value="u">Unit / apartment</option></select>
+    </label>
+    <label>Rooms <input id="rooms" type="number" min="1" max="10" value="3" required></label>
+    <label>Bathrooms <input id="bathroom" type="number" min="0" max="8" value="1" required></label>
+    <label>Car spaces <input id="car" type="number" min="0" max="10" value="1" required></label>
+    <label>Land size (m²) <input id="landsize" type="number" min="0" placeholder="optional"></label>
+    <label>Year built <input id="year_built" type="number" min="1850" max="2025" placeholder="optional"></label>
+    <button id="go" type="submit">Predict price</button>
+  </form>
+
+  <div id="result"></div>
+
+  <footer>Built with FastAPI, scikit-learn and XGBoost · <a href="/docs">API docs</a></footer>
+</main>
+<script>
+  const $ = id => document.getElementById(id);
+  const money = n => "$" + Math.round(n).toLocaleString("en-AU");
+  let known = new Set();
+
+  fetch("/suburbs").then(r => r.json()).then(list => {
+    known = new Set(list);
+    $("suburbs").innerHTML = list.map(s => `<option value="${s}">`).join("");
+  });
+
+  $("f").addEventListener("submit", async e => {
+    e.preventDefault();
+    const box = $("result");
+    box.style.display = "block";
+    if (!known.has($("suburb").value)) {
+      box.innerHTML = `<p class="error">Pick a suburb from the list.</p>`;
+      return;
+    }
+    const num = id => $(id).value === "" ? null : Number($(id).value);
+    const body = {
+      suburb: $("suburb").value, type: $("type").value,
+      rooms: num("rooms"), bathroom: num("bathroom"), car: num("car"),
+      landsize: num("landsize"), year_built: num("year_built"),
+    };
+    $("go").disabled = true;
+    try {
+      const r = await fetch("/predict", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+      const d = await r.json();
+      if (!r.ok) throw new Error(typeof d.detail === "string" ? d.detail : "Check the inputs.");
+      box.innerHTML = `
+        <div class="meta">Estimated sale price</div>
+        <div class="price">${money(d.predicted_price)}</div>
+        <p class="range">Likely range: ${money(d.low)} – ${money(d.high)}</p>
+        <p class="meta">${body.suburb} · ${d.suburb_region} · ${d.distance_to_cbd_km} km from the CBD</p>
+        <p class="meta">${d.note}</p>`;
+    } catch (err) {
+      box.innerHTML = `<p class="error">${err.message}</p>`;
+    } finally {
+      $("go").disabled = false;
+    }
+  });
+</script>
+</body>
+</html>
