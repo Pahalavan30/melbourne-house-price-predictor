@@ -21,6 +21,14 @@ MODEL = bundle["model"]
 FEATURES = bundle["features"]
 SUBURBS = json.loads((ROOT / "models" / "suburbs.json").read_text())
 
+# The source data wraps names with spaces in quotes ('Airport West').
+# The model was trained on those raw names, so users see clean names
+# and we map back to the raw name before predicting.
+def clean_label(text: str) -> str:
+    return text.strip("'")
+
+RAW_SUBURB = {clean_label(name): name for name in SUBURBS}
+
 # Typical error from the test set (MAPE) - shown to users as a price range
 TYPICAL_ERROR = 0.148
 
@@ -63,14 +71,15 @@ def health():
 
 @app.get("/suburbs")
 def list_suburbs() -> list[str]:
-    return sorted(SUBURBS)
+    return sorted(RAW_SUBURB)
 
 
 @app.post("/predict", response_model=Prediction)
 def predict(house: House):
-    info = SUBURBS.get(house.suburb)
-    if info is None:
+    raw_suburb = RAW_SUBURB.get(clean_label(house.suburb.strip()))
+    if raw_suburb is None:
         raise HTTPException(status_code=404, detail=f"Unknown suburb '{house.suburb}'. See /suburbs.")
+    info = SUBURBS[raw_suburb]
 
     row = pd.DataFrame([{
         "Rooms": house.rooms,
@@ -81,7 +90,7 @@ def predict(house: House):
         "Distance": info["distance"],
         "Type": house.type,
         "Regionname": info["region"],
-        "Suburb": house.suburb,
+        "Suburb": raw_suburb,
     }])[FEATURES]
     price = float(MODEL.predict(row)[0])
 
@@ -89,7 +98,7 @@ def predict(house: House):
         predicted_price=round(price, -3),
         low=round(price * (1 - TYPICAL_ERROR), -3),
         high=round(price * (1 + TYPICAL_ERROR), -3),
-        suburb_region=info["region"].strip("'"),
+        suburb_region=clean_label(info["region"]),
         distance_to_cbd_km=info["distance"],
         note="Based on 2016-2017 sales. Range shows the model's typical error (about 15%).",
     )
